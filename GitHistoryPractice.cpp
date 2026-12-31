@@ -16,6 +16,7 @@ int main()
 {
     cout << "10 + 5 = " << Add(10, 5) << endl;
     cout << "10 - 5 = " << Subtract(10, 5) << endl;
+    cout << "lets begin" << endl;
 
     return 0;
 }
